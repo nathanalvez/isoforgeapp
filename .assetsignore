@@ -1,0 +1,4 @@
+wrangler.jsonc
+.assetsignore
+dev-server.mjs
+.git
