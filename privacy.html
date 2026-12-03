@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="IsoForge Privacy Policy — Detailed disclosure on local storage, AES-256-GCM vault encryption, and Google Drive API (drive.file) usage." />
+    <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+    <link rel="icon" type="image/png" sizes="44x44" href="./assets/favicon.png" />
+    <link rel="shortcut icon" href="./favicon.ico" />
+    <link rel="canonical" href="https://isoforgeapp.dev/privacy.html" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./theme.js"></script>
+    <title>Privacy Policy — IsoForge</title>
+  </head>
+  <body>
+    <!-- Top Navigation -->
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="./index.html" class="brand" aria-label="IsoForge Home">
+          <img src="./assets/logo.svg" alt="IsoForge Logo" class="brand__logo" />
+          <span>IsoForge</span>
+          <span class="brand__tag">Desktop</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary Navigation">
+          <a href="./index.html" class="btn btn--ghost">Home</a>
+          <a href="./index.html#features" class="btn btn--ghost">Capabilities</a>
+          <a href="./privacy.html" class="btn btn--ghost" aria-current="page">Privacy Policy</a>
+          <a href="./terms.html" class="btn btn--ghost">Terms of Service</a>
+        </nav>
+
+        <div class="site-nav__actions">
+          <a href="./index.html#download" class="btn btn--primary">Download</a>
+          <button id="theme-toggle" class="btn btn--icon" type="button" title="Toggle Dark / Light Theme" aria-label="Toggle Dark or Light Theme">
+            <svg class="theme-icon--moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+            <svg class="theme-icon--sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="legal-wrapper">
+      <div class="legal-container">
+        <div class="legal-header">
+          <span class="section__label">Legal &amp; OAuth Disclosure</span>
+          <h1 class="section__title" style="margin-bottom: 0.35rem;">Privacy Policy</h1>
+          <p class="legal-header__meta">Application: <strong>IsoForge</strong> &bull; Effective Date: December 2, 2026 &bull; Last Updated: December 2, 2026</p>
+        </div>
+
+        <div class="legal-doc">
+          <section class="legal-section">
+            <h2>1. Overview &amp; Zero-Server Principle</h2>
+            <p>
+              <strong>IsoForge</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;the Application&rdquo;) is a local-first desktop Markdown workspace. IsoForge is engineered around a strict <strong>zero-server architecture</strong>: we do not operate backend databases, cloud relays, analytics trackers, or telemetry pipelines that collect your notes, files, or personal information.
+            </p>
+            <p>
+              All content you author in IsoForge remains exclusively on your local storage device and, if you explicitly enable Google Drive synchronization in the <strong>Home</strong> environment, inside your own personal Google Drive account.
+            </p>
+          </section>
+
+          <section class="legal-section">
+            <h2>2. Information We Access &amp; How Storage Modes Work</h2>
+            <p>Depending on the environment and storage mode you select inside IsoForge, data is handled locally on your device as follows:</p>
+            <ul>
+              <li>
+                <strong>Local Workspace Files:</strong> Plain Markdown (<code>.md</code>) documents and local image assets are read from and written directly to the directory you explicitly choose on your computer&apos;s file system.
+              </li>
+              <li>
+                <strong>Encrypted Vault (Enterprise &amp; Vault Mode):</strong> Notes and embedded media saved inside the IsoForge Vault are encrypted locally on your machine using authenticated <strong>AES-256-GCM</strong> encryption and hardened <strong>PBKDF2-SHA512</strong> key derivation. Decryption keys exist exclusively in volatile memory while unlocked and are wiped immediately upon locking. Neither passwords nor recovery credentials are ever transmitted over the network.
+              </li>
+              <li>
+                <strong>Application Preferences:</strong> Interface theme, typography settings, open tabs, and workspace preferences are persisted locally on your computer within standard application configuration storage.
+              </li>
+            </ul>
+          </section>
+
+          <section class="legal-section" id="google-api">
+            <h2>3. Google Account &amp; Google Drive API Data</h2>
+            <p>
+              Linking a Google account is <strong>completely optional</strong> and is only used if you choose the <strong>Home</strong> profile with Google Drive synchronization enabled. When you sign in with Google, IsoForge requests solely the following non-sensitive OAuth 2.0 scope:
+            </p>
+            <ul>
+              <li>
+                <code>https://www.googleapis.com/auth/drive.file</code> &mdash; Grants per-file access <strong>strictly limited</strong> to files and folders created or opened by IsoForge. IsoForge cannot browse, read, modify, or delete any other files stored in your Google Drive.
+              </li>
+            </ul>
+
+            <h3>3.1 How Google User Data Is Used</h3>
+            <ul>
+              <li>
+                <strong>Note &amp; Asset Synchronization:</strong> IsoForge creates and manages a dedicated <code>IsoForge</code> folder and managed asset directories in your Google Drive to create, read, rename, organize, and update your Markdown notes directly between your computer and Google&apos;s official HTTPS endpoints.
+              </li>
+              <li>
+                <strong>Trash / Soft Deletion:</strong> When you delete a cloud note inside IsoForge, the Application moves that item to your Google Drive Trash rather than permanently purging it.
+              </li>
+              <li>
+                <strong>Account Profile Display:</strong> IsoForge retrieves your basic Google account profile (display name, email address, and profile picture) solely to show which account is currently connected inside IsoForge&apos;s Account Settings UI.
+              </li>
+            </ul>
+
+            <h3>3.2 How OAuth Tokens Are Stored &amp; Protected</h3>
+            <p>
+              OAuth 2.0 access and refresh tokens issued by Google are stored <strong>exclusively on your local computer</strong> and encrypted at rest using your operating system&apos;s native credential protection mechanisms.
+            </p>
+            <p>
+              Session credentials remain isolated within privileged application contexts on your device and are never transmitted to, stored on, or shared with any external server or third party.
+            </p>
+
+            <div class="callout callout--info">
+              <span class="callout__title">Google API Services User Data Policy &mdash; Limited Use Disclosure</span>
+              IsoForge&apos;s use and transfer to any other app of information received from Google APIs will adhere to the
+              <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+              including the Limited Use requirements. Specifically, IsoForge does not sell Google user data, does not use Google user data for advertising, and does not use Google user data to train generalized artificial intelligence or machine learning models.
+            </div>
+          </section>
+
+          <section class="legal-section">
+            <h2>4. Data Sharing &amp; Third Parties</h2>
+            <p>
+              IsoForge does <strong>not</strong> sell, rent, trade, or transfer your personal data, notes, or Google Drive content to any third party. Network requests occur only in two transparent scenarios:
+            </p>
+            <ul>
+              <li><strong>Google APIs (Optional, Home Mode only):</strong> Direct HTTPS communication between your device and <code>googleapis.com</code> when you explicitly authenticate with Google Drive.</li>
+              <li><strong>Software Updates:</strong> Standard HTTPS checks against IsoForge&apos;s official release repository to check the latest version manifest and download official update packages.</li>
+            </ul>
+            <p>
+              In <strong>Enterprise</strong> mode, cloud synchronization is disabled at the architectural level so your workspace operates offline.
+            </p>
+          </section>
+
+          <section class="legal-section">
+            <h2>5. Data Retention, Revocation &amp; Deletion</h2>
+            <ul>
+              <li>
+                <strong>Disconnecting Google Drive:</strong> You may sign out at any time from <em>Settings &rarr; Account</em> inside IsoForge. Signing out immediately purges local encrypted session tokens and clears cached profile metadata from memory.
+              </li>
+              <li>
+                <strong>Revoking Access via Google:</strong> You can revoke IsoForge&apos;s OAuth authorization at any time directly from your Google Account security dashboard at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a>.
+              </li>
+              <li>
+                <strong>Deleting Your Files:</strong> Because all files reside on your own disk or in your personal Google Drive, you have full, direct control to move, export, or permanently delete your local folders, encrypted Vault files, and Google Drive <code>IsoForge</code> folder at any time.
+              </li>
+            </ul>
+          </section>
+
+          <section class="legal-section">
+            <h2>6. Children&apos;s Privacy &amp; Policy Updates</h2>
+            <p>
+              IsoForge does not knowingly collect personal information from anyone, including children under the age of 13. If we update this Privacy Policy to reflect new features or regulatory requirements, we will publish the revised policy on this page and update the &ldquo;Last Updated&rdquo; date above.
+            </p>
+          </section>
+
+          <section class="legal-section">
+            <h2>7. Contact Information</h2>
+            <p>
+              If you have any questions about this Privacy Policy, IsoForge&apos;s security practices, or our Google Drive integration, please contact the developer via our official repository or support email:
+            </p>
+            <ul>
+              <li><strong>Website:</strong> <a href="https://isoforgeapp.dev">isoforgeapp.dev</a></li>
+              <li><strong>Email:</strong> <a href="mailto:support@isoforgeapp.dev">support@isoforgeapp.dev</a></li>
+              <li><strong>Official Releases:</strong> <a href="https://github.com/nathanalvez/isoforgeapp/releases" target="_blank" rel="noopener noreferrer">github.com/nathanalvez/isoforgeapp/releases</a></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div style="display: flex; align-items: center; gap: 0.65rem;">
+          <img src="./assets/logo.svg" alt="IsoForge" width="22" height="22" />
+          <span class="site-footer__copy">&copy; 2026 IsoForge. All rights reserved.</span>
+        </div>
+
+        <nav class="site-footer__links" aria-label="Footer Legal Links">
+          <a href="./index.html">Home</a>
+          <a href="./index.html#features">Features</a>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="./terms.html">Terms of Service</a>
+          <a href="https://github.com/nathanalvez/isoforgeapp/releases" rel="noopener noreferrer" target="_blank">Releases</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

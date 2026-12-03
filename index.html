@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="IsoForge — Local-first Markdown workspace with AES-256-GCM encrypted vaults, precision PDF publishing, Mermaid diagrams, KaTeX math, and optional Google Drive sync." />
+    <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+    <link rel="icon" type="image/png" sizes="44x44" href="./assets/favicon.png" />
+    <link rel="shortcut icon" href="./favicon.ico" />
+    <link rel="canonical" href="https://isoforgeapp.dev/" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./theme.js"></script>
+    <title>IsoForge — Local-First Markdown &amp; Encrypted Knowledge Workspace</title>
+  </head>
+  <body>
+    <!-- Top Navigation -->
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="./index.html" class="brand" aria-label="IsoForge Home">
+          <img src="./assets/logo.svg" alt="IsoForge Logo" class="brand__logo" />
+          <span>IsoForge</span>
+          <span class="brand__tag">Desktop</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary Navigation">
+          <a href="#profiles" class="btn btn--ghost">Environments</a>
+          <a href="#features" class="btn btn--ghost">Capabilities</a>
+          <a href="#security" class="btn btn--ghost">Security &amp; OAuth</a>
+          <a href="./privacy.html" class="btn btn--ghost">Privacy Policy</a>
+          <a href="./terms.html" class="btn btn--ghost">Terms of Service</a>
+        </nav>
+
+        <div class="site-nav__actions">
+          <a href="#download" class="btn btn--primary">Download</a>
+          <button id="theme-toggle" class="btn btn--icon" type="button" title="Toggle Dark / Light Theme" aria-label="Toggle Dark or Light Theme">
+            <svg class="theme-icon--moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+            <svg class="theme-icon--sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="download">
+        <div class="container">
+          <div class="hero__eyebrow">
+            <span class="hero__dot"></span>
+            <span>Zero-Server Architecture &bull; Local-First &bull; Free Desktop App</span>
+          </div>
+
+          <h1 class="hero__title">Structured thinking, forged locally on your machine.</h1>
+          <p class="hero__subtitle">
+            <strong>IsoForge</strong> is a native desktop Markdown workspace built for technical documentation, research, and private note-taking — combining an AES-256-GCM encrypted local vault, optional personal Google Drive sync, Mermaid diagrams, KaTeX math, and studio-grade PDF export.
+          </p>
+
+          <div class="hero__cta-group">
+            <a href="https://github.com/nathanalvez/isoforgeapp/releases/latest" class="btn btn--primary btn--lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download IsoForge for Windows (x64)
+            </a>
+            <a href="#features" class="btn btn--secondary btn--lg">Explore Features</a>
+          </div>
+
+          <p class="hero__meta">
+            Also buildable for Linux (AppImage) &amp; macOS &bull; Automatic background updates via official release manifests
+          </p>
+
+          <!-- Faithful IsoForge Desktop Window Mockup -->
+          <div id="isoforge-window-preview" class="app-window" data-mockup-mode="read" aria-label="IsoForge Desktop Interface Preview">
+            <!-- 1. Frameless Obsidian/Windows Titlebar -->
+            <div class="app-titlebar">
+              <div class="app-titlebar__left">
+                <div class="app-titlebar__actions" aria-hidden="true">
+                  <!-- PanelLeft -->
+                  <span class="tb-icon-btn">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/></svg>
+                  </span>
+                  <!-- Search -->
+                  <span class="tb-icon-btn">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                  </span>
+                  <!-- ArrowUpDown -->
+                  <span class="tb-icon-btn">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21 16-4 4-4-4"/><path d="M17 20V4"/><path d="m3 8 4-4 4 4"/><path d="M7 4v16"/></svg>
+                  </span>
+                </div>
+
+                <div class="app-tabs">
+                  <div class="app-tab app-tab--active">
+                    <span class="app-tab__cloud-icon" aria-hidden="true">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+                    </span>
+                    <span>Getting Started</span>
+                    <span class="app-tab__close" aria-hidden="true">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                    </span>
+                  </div>
+                  <span class="app-tab__new" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                  </span>
+                </div>
+              </div>
+
+              <div class="app-titlebar__right" aria-hidden="true">
+                <span class="tb-online-status">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+                  <span>Online</span>
+                </span>
+                <span class="tb-icon-btn">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                </span>
+                <div class="tb-win-captions">
+                  <span class="tb-win-btn">
+                    <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.2"><line x1="2" y1="6" x2="10" y2="6"/></svg>
+                  </span>
+                  <span class="tb-win-btn">
+                    <svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="2" y="2" width="8" height="8"/></svg>
+                  </span>
+                  <span class="tb-win-btn">
+                    <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.2"><line x1="2.5" y1="2.5" x2="9.5" y2="9.5"/><line x1="9.5" y1="2.5" x2="2.5" y2="9.5"/></svg>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. Sidebar + Single-View Document Canvas -->
+            <div class="app-body">
+              <aside class="app-sidebar">
+                <!-- User Profile Header -->
+                <div class="sb-profile-row">
+                  <span>Nathan Alves</span>
+                  <span class="sb-avatar">NA</span>
+                </div>
+
+                <!-- Favorites Panel -->
+                <div class="sb-favorites">
+                  <div class="sb-section-title">Favorites</div>
+                  <ul class="sb-list">
+                    <li class="sb-item">
+                      <span class="icon-fav"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span>
+                      <span>Keyboard Shortcuts</span>
+                    </li>
+                    <li class="sb-item">
+                      <span class="icon-fav"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span>
+                      <span>Vault Security Guide</span>
+                    </li>
+                    <li class="sb-item sb-item--active">
+                      <span class="icon-fav"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span>
+                      <span>Getting Started</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <!-- Tabbed Explorer (LOCAL | CLOUD) -->
+                <div class="sb-tabs">
+                  <div class="sb-tab sb-tab--active">Local</div>
+                  <div class="sb-tab">Cloud</div>
+                </div>
+
+                <ul class="sb-list sb-explorer">
+                  <li class="sb-item">
+                    <span class="icon-chevron"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m9 18 6-6-6-6"/></svg></span>
+                    <span class="icon-folder"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg></span>
+                    <span>Onboarding</span>
+                  </li>
+                  <li class="sb-item">
+                    <span class="icon-chevron"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg></span>
+                    <span class="icon-folder"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg></span>
+                    <span>Knowledge Base</span>
+                  </li>
+                  <li class="sb-item sb-indent-1">
+                    <span class="sb-guide sb-guide--1"></span>
+                    <span class="icon-chevron"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m9 18 6-6-6-6"/></svg></span>
+                    <span class="icon-folder"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg></span>
+                    <span>Templates</span>
+                  </li>
+                  <li class="sb-item sb-indent-1">
+                    <span class="sb-guide sb-guide--1"></span>
+                    <span class="icon-chevron"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg></span>
+                    <span class="icon-folder"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg></span>
+                    <span>Guides</span>
+                  </li>
+                  <li class="sb-item sb-indent-2">
+                    <span class="sb-guide sb-guide--1"></span>
+                    <span class="sb-guide sb-guide--2"></span>
+                    <span class="icon-local"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span>
+                    <span>Markdown Syntax</span>
+                  </li>
+                  <li class="sb-item sb-indent-2">
+                    <span class="sb-guide sb-guide--1"></span>
+                    <span class="sb-guide sb-guide--2"></span>
+                    <span class="icon-local"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span>
+                    <span>Mermaid Diagrams</span>
+                  </li>
+                  <li class="sb-item sb-indent-2">
+                    <span class="sb-guide sb-guide--1"></span>
+                    <span class="sb-guide sb-guide--2"></span>
+                    <span class="icon-local"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span>
+                    <span>PDF Export Presets</span>
+                  </li>
+                  <li class="sb-item sb-indent-1">
+                    <span class="sb-guide sb-guide--1"></span>
+                    <span class="icon-local"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span>
+                    <span>Release Changelog</span>
+                  </li>
+                  <li class="sb-item">
+                    <span class="icon-chevron"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m9 18 6-6-6-6"/></svg></span>
+                    <span class="icon-folder"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg></span>
+                    <span>Archive</span>
+                  </li>
+                </ul>
+
+                <!-- Sidebar Bottom Footer Bar -->
+                <div class="sb-footer" aria-hidden="true">
+                  <div class="sb-footer__left">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M9 15h6"/><path d="M12 18v-6"/></svg>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 10v6"/><path d="M9 13h6"/><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>
+                  </div>
+                  <div class="sb-footer__brand">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
+                    <span>IsoForge 1.0</span>
+                  </div>
+                </div>
+              </aside>
+
+              <!-- 3. NoteHeader + Single-View Document Body -->
+              <div class="app-editor">
+                <div class="app-note-header">
+                  <div class="nh-left">
+                    <!-- Info & Outline Icons -->
+                    <span class="nh-icon-btn" title="Note Info">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                    </span>
+                    <span class="nh-icon-btn" title="Document Outline">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><line x1="10" x2="21" y1="6" y2="6"/><line x1="10" x2="21" y1="12" y2="12"/><line x1="10" x2="21" y1="18" y2="18"/><path d="M4 6h1v4"/><path d="M4 10h2"/><path d="M6 18H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg>
+                    </span>
+
+                    <span class="nh-divider"></span>
+
+                    <!-- Interactive Read / Edit Segmented Toggle -->
+                    <div class="nh-mode-toggle" role="group" aria-label="Editor Mode">
+                      <button id="mockup-btn-read" type="button" class="nh-mode-btn nh-mode-btn--active">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                        <span>Read</span>
+                      </button>
+                      <button id="mockup-btn-edit" type="button" class="nh-mode-btn">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>
+                        <span>Edit</span>
+                      </button>
+                    </div>
+
+                    <span class="nh-divider"></span>
+
+                    <!-- Assets | Export .md | Export PDF -->
+                    <span class="nh-action-item nh-action-item--secondary">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></svg>
+                      <span>Assets</span>
+                    </span>
+                    <span class="nh-divider nh-action-item--secondary"></span>
+                    <span class="nh-action-item nh-action-item--secondary">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
+                      <span>Export .md</span>
+                    </span>
+                    <span class="nh-divider nh-action-item--secondary"></span>
+                    <span class="nh-action-item">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                      <span>Export PDF</span>
+                    </span>
+                  </div>
+
+                  <!-- Saved Green Checkmark -->
+                  <span class="nh-saved-check" title="Saved">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                  </span>
+                </div>
+
+                <!-- Read Mode (Default — Single-Column Rendered Document) -->
+                <div class="app-doc-read">
+                  <div class="doc-h1">IsoForge Quickstart Guide</div>
+                  <div class="doc-h3">Overview</div>
+                  <p class="doc-p">
+                    Welcome to IsoForge — a local-first Markdown workspace engineered for structured technical writing, diagrams, and private knowledge management. Every document is stored as clean, portable Markdown with instant rendering for Mermaid flowcharts, KaTeX equations, and offline multi-language spellchecking.
+                  </p>
+
+                  <div class="doc-h2">1. Organizing Your Knowledge Base</div>
+                  <p class="doc-p">
+                    Pin frequent notes to Favorites, switch between Local folders and optional Google Drive sync in Home mode, or lock confidential documents inside an offline AES-256-GCM encrypted vault in Enterprise mode. Click <strong>Edit</strong> in the toolbar above to inspect the raw Markdown view.
+                  </p>
+
+                  <div class="doc-h2">2. Exporting Print-Ready PDFs</div>
+                  <p class="doc-p">
+                    Generate calibrated PDF documents with custom margins, typographic hierarchy, and print-optimized diagram palettes in a single click — without flickering your active workspace theme.
+                  </p>
+                </div>
+
+                <!-- Edit Mode (Interactive when user clicks "Edit" in toolbar) -->
+                <div class="app-doc-edit">
+                  <div><span class="cm-h"># IsoForge Quickstart Guide</span></div>
+                  <div>&nbsp;</div>
+                  <div><span class="cm-h">### Overview</span></div>
+                  <div>Welcome to IsoForge &mdash; a <span class="cm-bold">**local-first**</span> Markdown workspace engineered for structured technical writing and <span class="cm-hl">==private knowledge management==</span>.</div>
+                  <div>&nbsp;</div>
+                  <div><span class="cm-h">## 1. Organizing Your Knowledge Base</span></div>
+                  <div>Connect related notes with <span class="cm-muted">[[Mermaid Diagrams]]</span> and <span class="cm-muted">[[Vault Security Guide]]</span>, or seal confidential files with <span class="cm-bold">**AES-256-GCM**</span> encryption.</div>
+                  <div>&nbsp;</div>
+                  <div><span class="cm-h">## 2. Exporting Print-Ready PDFs</span></div>
+                  <div>Generate calibrated PDF documents with custom margins and print-optimized diagram palettes in a single click.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dual Environments Section (Mirrors SetupWizard.jsx) -->
+      <section class="section" id="profiles">
+        <div class="container">
+          <div class="section__header">
+            <span class="section__label">Two Dedicated Environments</span>
+            <h2 class="section__title">Tailored for personal cloud sync or strict offline isolation</h2>
+            <p class="section__desc">
+              IsoForge adapts its networking and storage engine to match your workflow. Both profiles are completely free and switchable from Account Settings.
+            </p>
+          </div>
+
+          <div class="profiles-grid">
+            <!-- Home Profile -->
+            <article class="profile-card profile-card--home">
+              <div class="profile-card__top">
+                <span class="badge badge--home">Personal &bull; Cloud + Local</span>
+              </div>
+              <h3 class="profile-card__title">Home Environment</h3>
+              <p class="profile-card__tagline">
+                Designed for personal knowledge bases and cross-device access backed by your own Google Drive.
+              </p>
+              <ul class="profile-card__list">
+                <li><span class="check-home">&#10003;</span><span><strong>Direct Google Drive Sync:</strong> Stores notes inside a dedicated <code>IsoForge</code> folder on your personal Drive.</span></li>
+                <li><span class="check-home">&#10003;</span><span><strong>Resilient Offline Queue:</strong> Keep writing without internet; pending edits sync automatically once connectivity returns.</span></li>
+                <li><span class="check-home">&#10003;</span><span><strong>Conflict Detection:</strong> Detects remote timestamp changes before overwriting cloud notes.</span></li>
+                <li><span class="check-home">&#10003;</span><span><strong>Hybrid Local Folder:</strong> Manage plain local <code>.md</code> files side-by-side with cloud documents.</span></li>
+              </ul>
+            </article>
+
+            <!-- Enterprise Profile -->
+            <article class="profile-card profile-card--enterprise">
+              <div class="profile-card__top">
+                <span class="badge badge--enterprise">Professional &bull; 100% Offline Vault</span>
+              </div>
+              <h3 class="profile-card__title">Enterprise Environment</h3>
+              <p class="profile-card__tagline">
+                Engineered for corporate environments, restricted networks, and sensitive technical documentation.
+              </p>
+              <ul class="profile-card__list">
+                <li><span class="check-enterprise">&#10003;</span><span><strong>Zero External Network Calls:</strong> Operates 100% offline with no cloud dependencies or firewall conflicts.</span></li>
+                <li><span class="check-enterprise">&#10003;</span><span><strong>Encrypted Local Vault:</strong> Protects both Markdown notes and embedded image assets with authenticated AES-256-GCM.</span></li>
+                <li><span class="check-enterprise">&#10003;</span><span><strong>App Lock &amp; Memory Protection:</strong> Decryption keys exist strictly in volatile memory while unlocked and are wiped on lock.</span></li>
+                <li><span class="check-enterprise">&#10003;</span><span><strong>Offline Recovery Kit:</strong> One-time Recovery Key paired with your local encrypted recovery file.</span></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Capabilities Grid -->
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section__header">
+            <span class="section__label">Core Capabilities</span>
+            <h2 class="section__title">Everything needed for serious technical writing</h2>
+            <p class="section__desc">
+              Built on CodeMirror 6 and a custom AST rendering pipeline for instant startup, zero telemetry, and deterministic document formatting.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card">
+              <div class="feature-card__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <h3 class="feature-card__title">CodeMirror 6 + Rich Visualizer</h3>
+              <p class="feature-card__desc">
+                20+ Markdown keybindings, auto-renumbered lists, inline hex color swatches, highlights, superscript/subscript, interactive task lists (<code>[ ]</code>, <code>[/]</code>, <code>[x]</code>), and per-tab undo/scroll persistence.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-card__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><path d="M10 6.5h4M17.5 10v4"></path></svg>
+              </div>
+              <h3 class="feature-card__title">Native Mermaid &amp; KaTeX Math</h3>
+              <p class="feature-card__desc">
+                Render flowcharts, sequence diagrams, state machines, and complex LaTeX equations (<code>$...$</code> and <code>$$...$$</code>) offline with instant SVG caching that adapts to Dark and Light themes.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-card__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+              </div>
+              <h3 class="feature-card__title">Studio-Grade PDF Export</h3>
+              <p class="feature-card__desc">
+                Dedicated print engine that re-renders Mermaid diagrams and typography specifically for crisp paper output, customizable page margins, headers/footers, and zero UI theme flicker.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-card__icon feature-card__icon--green">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+              </div>
+              <h3 class="feature-card__title">Zero-Knowledge Vault</h3>
+              <p class="feature-card__desc">
+                Authenticated AES-256-GCM encryption with hardened PBKDF2-SHA512 key derivation, unique per-write initialization vectors, crash-safe atomic saves, and encrypted image assets.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-card__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+              </div>
+              <h3 class="feature-card__title">Wikilinks &amp; Search Palette</h3>
+              <p class="feature-card__desc">
+                Connect ideas seamlessly using <code>[[wikilinks]]</code>, inspect live H1&ndash;H3 document outlines, drag-and-drop multi-tabs, and jump to any note instantly via the keyboard command palette.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-card__icon feature-card__icon--green">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="m22 22-5-10-5 10"></path><path d="M14 18h6"></path></svg>
+              </div>
+              <h3 class="feature-card__title">WebAssembly Spellchecker</h3>
+              <p class="feature-card__desc">
+                Isolated Web Worker running Hunspell WASM offline across 5 bundled languages (<code>en-US</code>, <code>pt-BR</code>, <code>es-ES</code>, <code>fr-FR</code>, <code>de-DE</code>) without sending a single word over the network.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Security & Google Cloud OAuth Transparency Section -->
+      <section class="section" id="security">
+        <div class="container">
+          <div class="trust-panel">
+            <div>
+              <span class="section__label">Data Ownership &amp; Google API Transparency</span>
+              <h2 class="trust-panel__title">Your notes never pass through our servers — because we don&apos;t have any.</h2>
+              <p class="trust-panel__text">
+                IsoForge is a standalone desktop client. When you choose to connect Google Drive in the <strong>Home</strong> profile, your computer communicates directly with Google&apos;s official HTTPS endpoints using the narrow, non-sensitive <code>drive.file</code> permission scope.
+              </p>
+              <p class="trust-panel__text">
+                IsoForge <strong>cannot</strong> see, list, read, or modify any existing personal files in your Google Drive — it can only access the notes and asset folders explicitly created by IsoForge itself.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem;">
+                <a href="./privacy.html" class="btn btn--secondary">Read Privacy Policy</a>
+                <a href="./terms.html" class="btn btn--secondary">Read Terms of Service</a>
+              </div>
+            </div>
+
+            <div class="trust-specs">
+              <div class="trust-spec">
+                <div class="trust-spec__label">Requested Google OAuth Scope</div>
+                <div class="trust-spec__value"><code>https://www.googleapis.com/auth/drive.file</code></div>
+              </div>
+              <div class="trust-spec">
+                <div class="trust-spec__label">OAuth Token Storage</div>
+                <div class="trust-spec__value">Encrypted locally on-device using native OS credential protection</div>
+              </div>
+              <div class="trust-spec">
+                <div class="trust-spec__label">Vault Cryptography</div>
+                <div class="trust-spec__value">Authenticated AES-256-GCM + hardened PBKDF2-SHA512 key derivation</div>
+              </div>
+              <div class="trust-spec">
+                <div class="trust-spec__label">Telemetry &amp; Third-Party Sharing</div>
+                <div class="trust-spec__value">None &mdash; compliant with Google API Limited Use Policy</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (Contains direct links required for Google OAuth Verification) -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div style="display: flex; align-items: center; gap: 0.65rem;">
+          <img src="./assets/logo.svg" alt="IsoForge" width="22" height="22" />
+          <span class="site-footer__copy">&copy; 2026 IsoForge. All rights reserved.</span>
+        </div>
+
+        <nav class="site-footer__links" aria-label="Footer Legal Links">
+          <a href="./index.html">Home</a>
+          <a href="#features">Features</a>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="./terms.html">Terms of Service</a>
+          <a href="https://github.com/nathanalvez/isoforgeapp/releases" rel="noopener noreferrer" target="_blank">Releases</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

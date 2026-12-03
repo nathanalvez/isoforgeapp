@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="IsoForge Terms of Service — Software license, local-first data ownership, zero-knowledge encrypted vault rules, and Google Drive sync terms." />
+    <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+    <link rel="icon" type="image/png" sizes="44x44" href="./assets/favicon.png" />
+    <link rel="shortcut icon" href="./favicon.ico" />
+    <link rel="canonical" href="https://isoforgeapp.dev/terms.html" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./theme.js"></script>
+    <title>Terms of Service — IsoForge</title>
+  </head>
+  <body>
+    <!-- Top Navigation -->
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="./index.html" class="brand" aria-label="IsoForge Home">
+          <img src="./assets/logo.svg" alt="IsoForge Logo" class="brand__logo" />
+          <span>IsoForge</span>
+          <span class="brand__tag">Desktop</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary Navigation">
+          <a href="./index.html" class="btn btn--ghost">Home</a>
+          <a href="./index.html#features" class="btn btn--ghost">Capabilities</a>
+          <a href="./privacy.html" class="btn btn--ghost">Privacy Policy</a>
+          <a href="./terms.html" class="btn btn--ghost" aria-current="page">Terms of Service</a>
+        </nav>
+
+        <div class="site-nav__actions">
+          <a href="./index.html#download" class="btn btn--primary">Download</a>
+          <button id="theme-toggle" class="btn btn--icon" type="button" title="Toggle Dark / Light Theme" aria-label="Toggle Dark or Light Theme">
+            <svg class="theme-icon--moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+            <svg class="theme-icon--sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="legal-wrapper">
+      <div class="legal-container">
+        <div class="legal-header">
+          <span class="section__label">Software Agreement &amp; Operational Rules</span>
+          <h1 class="section__title" style="margin-bottom: 0.35rem;">Terms of Service</h1>
+          <p class="legal-header__meta">Application: <strong>IsoForge</strong> &bull; Effective Date: December 2, 2026 &bull; Last Updated: December 2, 2026</p>
+        </div>
+
+        <div class="legal-doc">
+          <section class="legal-section">
+            <h2>1. Acceptance of Terms</h2>
+            <p>
+              By downloading, installing, or using the <strong>IsoForge</strong> desktop application (&ldquo;IsoForge&rdquo; or &ldquo;the Software&rdquo;), you agree to be bound by these Terms of Service and our <a href="./privacy.html">Privacy Policy</a>. If you do not agree to these terms, do not install or use the Software.
+            </p>
+          </section>
+
+          <section class="legal-section">
+            <h2>2. License Grant &amp; Permitted Use</h2>
+            <p>
+              IsoForge grants you a personal, worldwide, royalty-free, non-exclusive, revocable license to install and use the Software for both personal (<strong>Home</strong> profile) and professional/corporate (<strong>Enterprise</strong> profile) documentation, note-taking, and PDF publishing workflows, subject to these Terms.
+            </p>
+            <ul>
+              <li>You retain <strong>100% ownership and intellectual property rights</strong> over every Markdown note, encrypted Vault document, diagram, embedded image, and exported PDF document you create with IsoForge.</li>
+              <li>You may not distribute modified, malicious, or deceptive builds under the <strong>IsoForge</strong> brand name or impersonate official IsoForge release channels.</li>
+            </ul>
+          </section>
+
+          <section class="legal-section">
+            <h2>3. Local-First Storage &amp; User Backup Responsibility</h2>
+            <p>
+              IsoForge operates without a centralized vendor cloud. Your documents reside directly in your chosen local workspace directory, inside your local encrypted Vault, or inside your own personal Google Drive account.
+            </p>
+            <p>
+              Although IsoForge employs crash-safe atomic write operations to prevent file corruption during unexpected power loss or system interruptions, <strong>you are solely responsible for maintaining regular backups</strong> of your workspace directories, encrypted Vault metadata, and recovery credentials.
+            </p>
+          </section>
+
+          <section class="legal-section">
+            <h2>4. Zero-Knowledge Encrypted Vault &amp; Irreversible Key Rules</h2>
+            <p>
+              When using IsoForge&apos;s Encrypted Vault (including the <strong>Enterprise</strong> profile), your notes and embedded media assets are encrypted locally with authenticated <strong>AES-256-GCM</strong> encryption and hardened <strong>PBKDF2-SHA512</strong> key derivation.
+            </p>
+
+            <div class="callout callout--danger">
+              <span class="callout__title">Critical Rule — Zero Backdoors &amp; Permanent Data Loss Warning</span>
+              IsoForge never transmits, escrows, or stores your plaintext Vault password or Recovery Key on any server, nor does it store your Recovery Key in plaintext on disk. During Vault setup or password recovery, a one-time <strong>Recovery Key</strong> is displayed alongside a local encrypted recovery file. <strong>If you forget your Vault password AND lose either your Recovery Key or your local Vault recovery/metadata files, your encrypted notes cannot be decrypted or recovered by anyone, including the developers of IsoForge.</strong>
+            </div>
+
+            <ul>
+              <li>Do not manually modify encrypted Vault files or metadata outside the Software; cryptographic integrity checks will reject tampered or corrupted envelopes to protect against unauthorized alteration.</li>
+              <li>When exporting encrypted notes to Markdown (<code>.md</code>) or PDF, the exported output file is saved unencrypted at the destination you select; safeguarding exported files is your responsibility.</li>
+            </ul>
+          </section>
+
+          <section class="legal-section">
+            <h2>5. Google Drive Integration, Offline Queue &amp; Conflict Rules</h2>
+            <p>
+              If you enable Google Drive synchronization in the <strong>Home</strong> environment:
+            </p>
+            <ul>
+              <li>
+                <strong>Scope Limitation:</strong> IsoForge operates strictly within Google&apos;s <code>drive.file</code> permission scope, managing only the notes and asset folders created by IsoForge inside your Google Drive.
+              </li>
+              <li>
+                <strong>Offline Queue:</strong> Edits saved while offline are queued locally on your device and synchronized automatically when connectivity is restored. Uninstalling the Software or erasing local application data before queued offline changes sync may discard unsynced cloud edits.
+              </li>
+              <li>
+                <strong>Conflict Detection &amp; Soft Deletion:</strong> IsoForge checks remote modification timestamps to warn of concurrent edits, and cloud deletions move items to your Google Drive Trash rather than permanently purging them. Your use of Google Drive remains subject to Google&apos;s Terms of Service, storage quotas, and API availability.
+              </li>
+            </ul>
+          </section>
+
+          <section class="legal-section">
+            <h2>6. Automatic Software Updates</h2>
+            <p>
+              Desktop installations of IsoForge may periodically check official release channels to detect newer versions, download update packages in the background, and prompt you to apply updates upon restart. Updates are intended to improve stability, security, and compatibility.
+            </p>
+          </section>
+
+          <section class="legal-section">
+            <h2>7. Disclaimer of Warranties (&ldquo;AS IS&rdquo;)</h2>
+            <p>
+              THE SOFTWARE IS PROVIDED <strong>&ldquo;AS IS&rdquo;</strong> AND <strong>&ldquo;AS AVAILABLE&rdquo;</strong>, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE SOFTWARE WILL BE ERROR-FREE, UNINTERRUPTED, OR IMMUNE FROM HARDWARE FAILURE, OPERATING SYSTEM CHANGES, OR THIRD-PARTY API OUTAGES.
+            </p>
+          </section>
+
+          <section class="legal-section">
+            <h2>8. Limitation of Liability</h2>
+            <p>
+              TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS OF ISOFORGE BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES — INCLUDING LOSS OF DATA, LOSS OF ENCRYPTED VAULT ACCESS DUE TO LOST CREDENTIALS, SYNC CONFLICTS, OR BUSINESS INTERRUPTION — ARISING OUT OF OR IN CONNECTION WITH THE USE OR INABILITY TO USE THE SOFTWARE.
+            </p>
+          </section>
+
+          <section class="legal-section">
+            <h2>9. Changes to Terms &amp; Contact</h2>
+            <p>
+              We may revise these Terms of Service as new capabilities (such as additional platforms or synchronization features) are introduced. Continued use of IsoForge after changes take effect constitutes acceptance of the updated Terms.
+            </p>
+            <ul>
+              <li><strong>Website:</strong> <a href="https://isoforgeapp.dev">isoforgeapp.dev</a></li>
+              <li><strong>Email:</strong> <a href="mailto:support@isoforgeapp.dev">support@isoforgeapp.dev</a></li>
+              <li><strong>Official Releases:</strong> <a href="https://github.com/nathanalvez/isoforgeapp/releases" target="_blank" rel="noopener noreferrer">github.com/nathanalvez/isoforgeapp/releases</a></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div style="display: flex; align-items: center; gap: 0.65rem;">
+          <img src="./assets/logo.svg" alt="IsoForge" width="22" height="22" />
+          <span class="site-footer__copy">&copy; 2026 IsoForge. All rights reserved.</span>
+        </div>
+
+        <nav class="site-footer__links" aria-label="Footer Legal Links">
+          <a href="./index.html">Home</a>
+          <a href="./index.html#features">Features</a>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="./terms.html">Terms of Service</a>
+          <a href="https://github.com/nathanalvez/isoforgeapp/releases" rel="noopener noreferrer" target="_blank">Releases</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
