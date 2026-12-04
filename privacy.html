@@ -120,16 +120,18 @@
           </section>
 
           <section class="legal-section">
-            <h2>4. Data Sharing &amp; Third Parties</h2>
+            <h2>4. Data Sharing, Third Parties &amp; Privacy-Safe Updates</h2>
             <p>
               IsoForge does <strong>not</strong> sell, rent, trade, or transfer your personal data, notes, or Google Drive content to any third party. Network requests occur only in two transparent scenarios:
             </p>
             <ul>
               <li><strong>Google APIs (Optional, Home Mode only):</strong> Direct HTTPS communication between your device and <code>googleapis.com</code> when you explicitly authenticate with Google Drive.</li>
-              <li><strong>Software Updates:</strong> Standard HTTPS checks against IsoForge&apos;s official release repository to check the latest version manifest and download official update packages.</li>
+              <li>
+                <strong>Privacy-Preserving Software Updates:</strong> In the <strong>Home</strong> profile, IsoForge performs an anonymous, read-only HTTPS check against our public GitHub Releases channel to compare the published version number against your installed version. This check transmits <strong>zero</strong> personal identifiers, account tokens, device fingerprints, workspace paths, or note data.
+              </li>
             </ul>
             <p>
-              In <strong>Enterprise</strong> mode, cloud synchronization is disabled at the architectural level so your workspace operates offline.
+              In <strong>Enterprise</strong> mode, both cloud synchronization and automatic startup update checks are disabled by design so your workspace operates strictly offline unless you manually click <em>Check for Updates</em> in Settings.
             </p>
           </section>
 

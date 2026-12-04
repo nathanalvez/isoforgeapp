@@ -117,10 +117,15 @@
           </section>
 
           <section class="legal-section">
-            <h2>6. Automatic Software Updates</h2>
+            <h2>6. Automatic Software Updates &amp; Privacy Guarantees</h2>
             <p>
-              Desktop installations of IsoForge may periodically check official release channels to detect newer versions, download update packages in the background, and prompt you to apply updates upon restart. Updates are intended to improve stability, security, and compatibility.
+              In the <strong>Home</strong> profile, desktop installations of IsoForge periodically query our public GitHub Releases channel over read-only HTTPS to detect newer versions, download differential or full update packages in the background, and notify you when an update is ready to apply.
             </p>
+            <ul>
+              <li><strong>Zero Telemetry in Update Checks:</strong> Update checks never transmit user identities, usage analytics, workspace metadata, or document contents.</li>
+              <li><strong>Enterprise Offline Respect:</strong> In the <strong>Enterprise</strong> profile, automatic startup update checks are disabled by default to preserve strict offline network isolation; updates are checked only when manually triggered by the user in Settings.</li>
+              <li><strong>Unsaved Work Protection:</strong> Applying an update respects IsoForge&apos;s unsaved-changes safeguard and will prompt for confirmation rather than discarding open edits.</li>
+            </ul>
           </section>
 
           <section class="legal-section">
